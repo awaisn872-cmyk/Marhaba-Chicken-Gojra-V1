@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Marhaba Chicken</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+
+<section class="checkout">
+
+    <h1>Checkout</h1>
+
+    <form id="checkoutForm">
+
+        <input type="text" id="name" placeholder="Full Name" required>
+
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <input type="text" id="address" placeholder="Delivery Address" required>
+
+        <textarea id="note" placeholder="Order Notes (Optional)"></textarea>
+
+        <select id="payment">
+            <option>Cash On Delivery</option>
+        </select>
+
+        <button type="submit">
+            Place Order On WhatsApp
+        </button>
+
+    </form>
+
+</section>
+
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

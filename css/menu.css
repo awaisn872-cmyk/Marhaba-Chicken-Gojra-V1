@@ -1,0 +1,268 @@
+/* ===========================
+MENU HERO
+=========================== */
+
+.menu-hero{
+    width:100%;
+    height:45vh;
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("../images/menu.png");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+}
+
+.menu-hero h1{
+    font-size:60px;
+    color:#F4A100;
+}
+
+.menu-hero p{
+    margin-top:15px;
+    font-size:20px;
+    color:#ddd;
+}
+
+
+/* ===========================
+SEARCH
+=========================== */
+
+.search-section{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto 40px;
+}
+
+.search-section input{
+    width:100%;
+    padding:18px 25px;
+    border:none;
+    outline:none;
+    border-radius:50px;
+    background:#1b1b1b;
+    color:#fff;
+    font-size:17px;
+    border:2px solid #2d2d2d;
+}
+
+.search-section input:focus{
+    border-color:#F4A100;
+}
+
+
+/* ===========================
+CATEGORY BUTTONS
+=========================== */
+
+.menu-category{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.menu-category button{
+
+    padding:12px 25px;
+    border:none;
+    cursor:pointer;
+
+    border-radius:40px;
+
+    background:#1b1b1b;
+
+    color:white;
+
+    transition:.3s;
+
+    font-size:16px;
+}
+
+.menu-category button:hover,
+.menu-category .active{
+
+    background:#A31621;
+}
+
+
+/* ===========================
+MENU GRID
+=========================== */
+
+.menu-container{
+
+    width:90%;
+    max-width:1300px;
+
+    margin:70px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:35px;
+
+}
+
+
+/* ===========================
+CARD
+=========================== */
+
+.menu-card{
+
+    background:#1b1b1b;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    text-align:center;
+
+    padding-bottom:25px;
+
+}
+
+.menu-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(244,161,0,.25);
+
+}
+
+.menu-card img{
+
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.menu-card h3{
+
+    margin-top:20px;
+
+    font-size:24px;
+}
+
+.menu-card p{
+
+    color:#bbb;
+
+    margin:12px 20px;
+
+    line-height:1.6;
+
+}
+
+.menu-card h4{
+
+    color:#F4A100;
+
+    font-size:28px;
+
+    margin:20px 0;
+
+}
+
+.menu-card button{
+
+    border:none;
+
+    background:#A31621;
+
+    color:white;
+
+    padding:13px 30px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+.menu-card button:hover{
+
+    background:#F4A100;
+
+    color:#111;
+
+}
+
+.card-actions{
+    position:absolute;
+    top:15px;
+    right:15px;
+}
+
+.menu-card{
+    position:relative;
+}
+
+.wishlist-btn{
+
+    width:45px;
+    height:45px;
+
+    border:none;
+    border-radius:50%;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.wishlist-btn:hover{
+
+    background:#A31621;
+    color:white;
+
+}
+
+.search-box{
+    width:90%;
+    max-width:600px;
+    margin:40px auto;
+    display:flex;
+}
+
+.search-box input{
+    flex:1;
+    padding:15px;
+    font-size:16px;
+    border:2px solid #F4A100;
+    border-right:none;
+    border-radius:10px 0 0 10px;
+    outline:none;
+}
+
+.search-box button{
+    width:60px;
+    border:none;
+    background:#F4A100;
+    color:#111;
+    cursor:pointer;
+    border-radius:0 10px 10px 0;
+    font-size:20px;
+}
